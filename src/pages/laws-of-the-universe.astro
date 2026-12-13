@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = "Laws of the Universe - Elias Witt";
+const pageDescription = "Eleven laws of work and judgment — Parkinson, Hofstadter, Hanlon, Pareto, Peter, Hick, Goodhart, Dunning-Kruger, Occam, Chesterton, and Brooks — in plain English.";
+
+const laws = [
+	{
+		name: "Parkinson's Law",
+		definition: "Work expands to fill the time available for its completion. Give a task a week and it will take the week, even if a couple of hours would have done.",
+	},
+	{
+		name: "Hofstadter's Law",
+		definition: "It always takes longer than you expect, even when you account for Hofstadter's Law. Planning for slip still underestimates the slip.",
+	},
+	{
+		name: "Hanlon's Razor",
+		definition: "Never attribute to malice what is adequately explained by stupidity, or by simple mistakes. Most messes are incompetence, not a plot.",
+	},
+	{
+		name: "The Pareto Principle (80/20)",
+		definition: "Roughly 80% of effects come from 20% of causes. A small slice of work, customers, or bugs usually drives most of the outcome.",
+	},
+	{
+		name: "The Peter Principle",
+		definition: "In a hierarchy, people get promoted until they reach their level of incompetence. Strong work in one role is not the same as skill in the next.",
+	},
+	{
+		name: "Hick's Law",
+		definition: "The more choices you present, the longer it takes to decide. Cut options when you want people to move.",
+	},
+	{
+		name: "Goodhart's Law",
+		definition: "When a measure becomes a target, it stops being a good measure. People optimize the metric and the thing you cared about drifts.",
+	},
+	{
+		name: "The Dunning-Kruger Effect",
+		definition: "People with low skill in an area tend to overestimate their ability, while experts tend to underestimate theirs. Confidence is a weak signal of competence.",
+	},
+	{
+		name: "Occam's Razor",
+		definition: "Among competing explanations, prefer the one with the fewest assumptions. The simplest account that fits the facts is the one to try first.",
+	},
+	{
+		name: "Chesterton's Fence",
+		definition: "Don't remove a fence or rule until you understand why it was put there. Old constraints often encode a cost someone already paid.",
+	},
+	{
+		name: "Brooks's Law",
+		definition: "Adding people to a late software project makes it later. New hands need ramp-up, and communication cost grows faster than output.",
+	},
+];
+---
+
+<Layout
+	title={pageTitle}
+	description={pageDescription}
+	ogTitle={pageTitle}
+	ogUrl="https://eliaswitt.com/laws-of-the-universe"
+>
+	<main class="pb-20">
+		<div class="w-full mt-10 max-w-[1300px] mx-auto px-5 md:px-10">
+			<h1 class="text-light_blue text-3xl md:text-4xl font-bold">
+				laws of the universe
+			</h1>
+			<p class="text-light_blue text-base mt-6 max-w-[40rem] text-pretty leading-relaxed">
+				Rules that keep showing up in software, teams, and everyday judgment. Short, and usually true.
+			</p>
+
+			<ol class="mt-12 max-w-[42rem] space-y-5">
+				{laws.map((law, index) => (
+					<li class="border border-line rounded-md px-5 py-4 md:px-6 md:py-5">
+						<h2 class="text-accent_pink text-lg md:text-xl font-bold leading-snug">
+							<span class="text-subtle_blue font-semibold tabular-nums mr-2">{index + 1}.</span>
+							{law.name}
+						</h2>
+						<p class="text-light_blue text-base mt-2 leading-relaxed text-pretty">
+							{law.definition}
+						</p>
+					</li>
+				))}
+			</ol>
+		</div>
+	</main>
+</Layout>

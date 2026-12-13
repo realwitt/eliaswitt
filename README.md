@@ -9,7 +9,7 @@ Personal site for [Elias Witt](https://eliaswitt.com). Static Astro site, deploy
 - **Tailwind CSS 3** via `@astrojs/tailwind` (`tailwind.config.mjs`)
 - **TypeScript** with `astro check` on every build
 
-Pages: `/`, `/projects`, `/musings`, `/fakermaker3000`.
+Pages: `/`, `/projects`, `/musings`, `/fakermaker3000`, `/laws-of-the-universe`.
 
 ## Commands
 

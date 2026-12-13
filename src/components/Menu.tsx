@@ -46,7 +46,7 @@ export function Menu() {
             <div className="absolute top-0 mt-[48px] overflow-hidden">
                 <div className={`group/menu md:absolute md:h-0 w-[100vw] bg-line transition-transform duration-200 ease-in-out
                   ${showMenu ? '' : '-translate-y-full'}`}>
-                    <a className="flex group hover:bg-accent_pink" href="/projects">
+                    <a className="flex group hover:bg-accent_pink focus-visible:bg-accent_pink focus-visible:outline-none" href="/projects">
                         {/* !Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc */}
                         <svg className="h-6 mt-[19px] ml-4 fill-accent_purple group-hover:fill-dark_blue "
                              xmlns="http://www.w3.org/2000/svg"
@@ -62,7 +62,7 @@ export function Menu() {
                         </div>
                     </a>
                     <div className="h-[1.5px] bg-accent_purple group-hover/menu:absolute group-hover:bg-none"/>
-                    <a className="flex group hover:bg-accent_pink" href="/musings">
+                    <a className="flex group hover:bg-accent_pink focus-visible:bg-accent_pink focus-visible:outline-none" href="/musings">
                         {/* !Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc */}
                         <svg className="h-6 mt-[18px] ml-3.5 fill-accent_purple group-hover:fill-dark_blue "
                              xmlns="http://www.w3.org/2000/svg"
@@ -74,6 +74,20 @@ export function Menu() {
                         </svg>
                         <div
                             className="py-4 pl-4 text-xl font-bold text-accent_purple block group-hover:text-dark_blue group-hover:border-b-[1.5px] group-hover:border-accent_pink">musings
+                        </div>
+                    </a>
+                    <div className="h-[1.5px] bg-accent_purple group-hover/menu:absolute group-hover:bg-none"/>
+                    <a className="flex group hover:bg-accent_pink focus-visible:bg-accent_pink focus-visible:outline-none" href="/laws-of-the-universe">
+                        <svg className="h-6 mt-[19px] ml-4 fill-accent_purple group-hover:fill-dark_blue group-focus-visible:fill-dark_blue"
+                             xmlns="http://www.w3.org/2000/svg"
+                             viewBox="0 0 24 24"
+                             aria-hidden="true">
+                            <path opacity=".4" d="M3.8 8.2 7 16.5H.6L3.8 8.2zm16.4 0L23.4 16.5H17l3.2-8.3z"/>
+                            <path d="M11.25 3h1.5v2.1l8.4 2.7-.5 1.4L12.75 6.7v11.05h3.5v1.5h-8.5v-1.5h3.5V6.7L4.35 9.2l-.5-1.4 8.4-2.7V3z"/>
+                        </svg>
+                        <div
+                            className="py-4 pl-4 text-xl font-bold text-accent_purple block group-hover:text-dark_blue group-hover:border-b-[1.5px] group-hover:border-accent_pink group-focus-visible:text-dark_blue">
+                            laws
                         </div>
                     </a>
                 </div>
