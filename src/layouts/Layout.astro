@@ -53,8 +53,9 @@ const headDescription = Astro.props.description ?? "Fullstack Software Engineer"
 </head>
 <body class="flex flex-col bg-dark_blue min-h-dvh">
 
-<!-- navbar -->
-<div class="flex-none select-none w-full flex md:mt-3 mb-2 h-10 max-w-[1300px] mx-auto md:px-10">
+<!-- navbar stays in flow, then sticks to the viewport (the document is the scroll container) -->
+<header class="sticky top-0 z-50 flex-none w-full bg-dark_blue md:pt-3 pb-1">
+<div class="select-none w-full flex mb-2 h-10 max-w-[1300px] mx-auto md:px-10">
     <!-- logo -->
     <div class="relative w-min top-1 md:left-0 right-5 z-10 pl-10 md:pl-0">
         <a class="group" href="/">
@@ -105,7 +106,8 @@ const headDescription = Astro.props.description ?? "Fullstack Software Engineer"
     <Menu client:load />
 </div>
 <!-- line -->
-<div class="h-0.5 w-full bg-line mb-1 max-w-[1240px] mx-auto" />
+<div class="h-0.5 w-full bg-line max-w-[1240px] mx-auto" />
+</header>
 
 <slot/>
 <div class="grow" />
@@ -119,6 +121,14 @@ const headDescription = Astro.props.description ?? "Fullstack Software Engineer"
 <style is:global>
     html {
         font-family: "JetBrains Mono", sans-serif;
+        /* keep in-page anchors below the sticky header */
+        scroll-padding-top: 3.5rem;
+    }
+
+    @media (min-width: 768px) {
+        html {
+            scroll-padding-top: 4.25rem;
+        }
     }
 
     code {

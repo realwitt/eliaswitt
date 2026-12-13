@@ -42,9 +42,9 @@ export function Menu() {
                 </svg>
             </div>
 
-            {/* mobile menu */}
-            <div className="absolute top-0 mt-[48px] overflow-hidden">
-                <div className={`group/menu md:absolute md:h-0 w-[100vw] bg-line transition-transform duration-200 ease-in-out
+            {/* mobile menu; positioned against the sticky header so it stays put while scrolled */}
+            <div className="pointer-events-none absolute inset-x-0 top-[48px] overflow-hidden">
+                <div className={`group/menu pointer-events-auto md:absolute md:h-0 w-full bg-line transition-transform duration-200 ease-in-out
                   ${showMenu ? '' : '-translate-y-full'}`}>
                     <a className="flex group hover:bg-accent_pink focus-visible:bg-accent_pink focus-visible:outline-none" href="/projects">
                         {/* !Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc */}
